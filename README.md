@@ -7,7 +7,7 @@
 <h3 align="center">I'm Collins, a Full-Stack Developer 👨‍💻 AI/ML &amp; DevOps enthusiast 🚀</h3>
 
 - 🚀 Building full-stack and AI-native apps: RAG systems, AI agents, and AI-powered tools
-- 🌱 Currently deepening my skills in DevOps, cloud infrastructure, and ML engineering
+- 🌱 Currently deepening my skills in Agentic Workflows and DevOps
 - 💡 React/Next.js and Python/FastAPI are my daily drivers
 - ❓ Ask me about React, TypeScript, system design, or anything full-stack
 - 🔗 Check out my work at my [portfolio](https://codexgrey.github.io/Portfolio/)
