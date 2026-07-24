@@ -4,7 +4,7 @@
   <img src="assets/me3.png" width="220" alt="Collins Ovuakporaye" />
 </p>
 
-<h3 align="center">I'm Collins, a full-stack developer 👨‍💻 AI/ML &amp; DevOps enthusiast 🚀</h3>
+<h3 align="center">I'm Collins, a Full-Stack Developer 👨‍💻 AI/ML &amp; DevOps enthusiast 🚀</h3>
 
 - 🚀 Building full-stack and AI-native apps: RAG systems, AI agents, and AI-powered tools
 - 🌱 Currently deepening my skills in DevOps, cloud infrastructure, and ML engineering
