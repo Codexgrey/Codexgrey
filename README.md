@@ -1,4 +1,4 @@
-<h1 align="center">DEV Pseudonym: Codexgrey 👋</h1>
+<h1 align="center">Pseudonym: Codexgrey 👋</h1>
 
 <p align="center">
   <img src="assets/me3.png" width="220" alt="Collins Ovuakporaye" />
