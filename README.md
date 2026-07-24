@@ -59,12 +59,12 @@
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Codexgrey&hide_border=true&background=0D1117&ring=59B256&fire=59B256&currStreakLabel=59B256" alt="GitHub streak stats" height="165" />
+  <img src="https://streak-stats.demolab.com/?user=Codexgrey&hide_border=true&background=0D1117&ring=59B256&fire=59B256&currStreakLabel=59B256&sideLabels=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="GitHub streak stats" height="165" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/Codexgrey?label=followers&style=social" alt="followers" />
-  <img src="https://komarev.com/ghpvc/?username=Codexgrey&label=Profile%20Views&color=59b256&style=flat" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Codexgrey&label=Profile%20Views&color=59b256&style=flat&base=300" alt="profile views" />
 </p>
 
 <!---
