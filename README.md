@@ -1,10 +1,10 @@
-<h1 align="center">Pseudonym: Codexgrey 👋</h1>
+<h1 align="center">Codename: Codexgrey 👋</h1>
 
 
 <h3 align="center">I'm Collins, a DevOps and Software Engineer 👨‍💻 </h3>
 
 - 🚀 Building features, applications and products
-- 🌱 Currently deepening my skills in Agentic Workflows and DevOps
+- 🌱 Currently cutting my teeth in Agentic Workflows, AIOps and DevOps
 - 💡 React/Next.js and Python/FastAPI are key components of my stack
 - ❓ Talk to me about React, Python, System Design, DevOps etc.
 - 🔗 Check out my work at my [portfolio](https://codexgrey.github.io/Portfolio/)
