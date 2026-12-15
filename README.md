@@ -17,23 +17,54 @@
 <tr>
 <td valign="top" width="33%">
 
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=py,ts,js,bash,powershell,java,cs,cpp&perline=4" alt="Python, TypeScript, JavaScript, Bash, PowerShell, Java, C#, C++" />
+
+</td>
+<td valign="top" width="33%">
+
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind" />
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,redux,tailwind,vite&perline=4" alt="HTML, CSS, React, Next.js, Redux, Tailwind CSS, Vite" />
 
 </td>
 <td valign="top" width="33%">
 
-**Backend**
+**Backend &amp; Data**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,python,postgres,prisma" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django,flask,postgres,prisma&perline=4" alt="Node.js, Express, FastAPI, Django, Flask, PostgreSQL, Prisma" />
+
+<sub>Plus SQLAlchemy and Drizzle</sub>
+
+</td>
+</tr>
+<tr>
+<td valign="top" width="33%">
+
+**CI/CD &amp; Containers**
+
+<img src="https://skillicons.dev/icons?i=githubactions,docker,openshift,linux&perline=4" alt="GitHub Actions, Docker, OpenShift, Linux" />
+
+<sub>Plus Tekton and gunicorn</sub>
 
 </td>
 <td valign="top" width="33%">
 
-**Tools &amp; Platforms**
+**Testing &amp; Quality**
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,aws,azure,vercel,figma,linux" />
+<img src="https://skillicons.dev/icons?i=selenium,gherkin,vitest&perline=4" alt="Selenium, Gherkin, Vitest" />
+
+<sub>Plus Playwright, Behave, unittest, nose, factory-boy, pylint, flake8 and Snyk</sub>
+
+</td>
+<td valign="top" width="33%">
+
+**Cloud &amp; Tools**
+
+<img src="https://skillicons.dev/icons?i=aws,azure,cloudflare,vercel,netlify,git,github,figma&perline=4" alt="AWS, Azure, Cloudflare, Vercel, Netlify, Git, GitHub, Figma" />
+
+<sub>Plus IBM Watson NLP and GitHub Pages</sub>
 
 </td>
 </tr>
