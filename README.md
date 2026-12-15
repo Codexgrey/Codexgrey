@@ -33,7 +33,7 @@
 
 **Backend &amp; Data**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django,flask,postgres,prisma&perline=4" alt="Node.js, FastAPI, Django, Flask, PostgreSQL, Prisma" />
+<img src="https://skillicons.dev/icons?i=nodejs,fastapi,django,flask,postgres,prisma&perline=4" alt="Node.js, FastAPI, Django, Flask, PostgreSQL, Prisma" />
 
 <sub>Plus SQLAlchemy and Drizzle</sub>
 
@@ -62,7 +62,7 @@
 
 **Cloud &amp; Tools**
 
-<img src="https://skillicons.dev/icons?i=aws,azure,cloudflare,vercel,netlify,git,github,figma&perline=4" alt="AWS, Azure, Cloudflare, Vercel, Git, GitHub, Figma" />
+<img src="https://skillicons.dev/icons?i=aws,azure,cloudflare,vercel,git,github,figma&perline=4" alt="AWS, Azure, Cloudflare, Vercel, Git, GitHub, Figma" />
 
 <sub>Plus IBM Watson NLP and GitHub Pages</sub>
 
