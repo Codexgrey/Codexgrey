@@ -1,15 +1,12 @@
 <h1 align="center">Pseudonym: Codexgrey 👋</h1>
 
-<p align="center">
-  <img src="assets/me3.png" width="220" alt="Collins Ovuakporaye" />
-</p>
 
-<h3 align="center">I'm Collins, a Full-Stack Engineer 👨‍💻 AI &amp; DevOps enthusiast 🚀</h3>
+<h3 align="center">I'm Collins, a DevOps and Software Engineer 👨‍💻 </h3>
 
-- 🚀 Building full-stack and AI-native apps: RAG systems, AI agents, and AI-powered tools
+- 🚀 Building features, applications and products
 - 🌱 Currently deepening my skills in Agentic Workflows and DevOps
-- 💡 React/Next.js and Python/FastAPI are my daily drivers
-- ❓ Ask me about React, Python, System Design, or anything Full-Stack
+- 💡 React/Next.js and Python/FastAPI are key components of my stack
+- ❓ Talk to me about React, Python, System Design, DevOps etc.
 - 🔗 Check out my work at my [portfolio](https://codexgrey.github.io/Portfolio/)
 
 <br />
